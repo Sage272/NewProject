@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="PublishConfigData" autoUpload="Always" serverName="pi@172.17.21.2:22 agent (9)" remoteFilesAllowedToDisappearOnAutoupload="false">
+    <serverData>
+      <paths name="pi@172.17.21.2:22 agent">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/home/pi/Example Programs" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="pi@172.17.21.2:22 agent (2)">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/home/pi/Example Programs" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="pi@172.17.21.2:22 agent (3)">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/home/pi/Example Programs/NewProjectTest" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="pi@172.17.21.2:22 agent (4)">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/home/pi/Example Programs/NewProjectTest" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="pi@172.17.21.2:22 agent (5)">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/home/pi/Example Programs/NewProjectTest" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="pi@172.17.21.2:22 agent (6)">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/home/pi/Example Programs/NewProjectTest" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="pi@172.17.21.2:22 agent (7)">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/home/pi/Example Programs/NewProjectTest" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="pi@172.17.21.2:22 agent (8)">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/home/pi/Example Programs/NewProjectTest" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="pi@172.17.21.2:22 agent (9)">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/home/pi/Example Programs/NewProjectTest" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+    </serverData>
+    <option name="myAutoUpload" value="ALWAYS" />
+  </component>
+</project>
